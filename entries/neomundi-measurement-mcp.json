@@ -2,9 +2,11 @@
   "name": "NeoMundi Measurement MCP",
   "url": "https://neomundi.io/",
   "repository": "https://github.com/neomundi-io/neomundi-measurement-mcp",
-  "description": "Uses a NeoMundi API key to measure chatbot answers and returns named signals, their sources, and reasons for missing values.",
-  "kind": "software",
+  "description": "Measures chatbot answers and reports signals and their sources through a hosted MCP server restricted to pre-authorised pilots with written acceptance.",
+  "kind": "mcp_server",
+  "mcpRelation": "official",
+  "mcpEndpoint": "https://mcp.neomundi.org/mcp",
   "section": "analytics-monitoring",
-  "tags": ["ai", "mcp", "monitoring"],
+  "tags": ["ai", "monitoring"],
   "license": "MIT"
 }
